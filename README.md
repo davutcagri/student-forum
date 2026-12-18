@@ -1,4 +1,4 @@
-# StudentForum
+# Student Forum
 
 StudentForum is a full-stack forum application I built for university students to share posts, comment on discussions and find other students.
 
